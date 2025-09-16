@@ -1,0 +1,23 @@
+.header{
+  display: flex;  
+  justify-content: center;
+  color: rgb(34, 34, 34);
+}
+
+button{
+    width: 150px;
+    
+} 
+
+.btn{
+    display: flex;
+    justify-content: center;
+}
+
+body{
+    overflow-y:hidden
+}
+      .form-box {
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        border-radius: 12px;
+      }
